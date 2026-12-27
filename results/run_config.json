@@ -1,0 +1,36 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "runs": [
+    "group",
+    "group_aug",
+    "image",
+    "image_aug",
+    "noambig"
+  ],
+  "backbones": {
+    "vgg16": "features_dedup.npy",
+    "resnet50": "features_resnet50_dedup.npy",
+    "densenet121": "features_densenet121_dedup.npy"
+  },
+  "head": "BN-Dense(512)-Drop(0.4)-BN-Dense(256)-Drop(0.3)-Dense(1,sigmoid)",
+  "optimizer": "RMSprop",
+  "learning_rate": 0.001,
+  "batch": 32,
+  "epochs_max": 200,
+  "early_stopping": "val_loss patience 15",
+  "lr_plateau": "0.5 / 7",
+  "class_weights": "balanced, from training rows only",
+  "inner_validation": "15% of tumor and 15% of non-tumor units, >=1 each, rng(seed*100+fold)",
+  "split_rule": "Deterministic patient-exclusive split over duplicate-linked units.\n    1) tumor units, largest first, each to the fold with the fewest tumor units\n       (ties: fewest slices, then lowest fold number);\n    2) non-tumor units, largest first, each to the fold with the fewest slices\n       (ties: fewest units, then lowest fold number).",
+  "ambiguous": [
+    "Brain tumor operated with ventricular hemorrhage",
+    "Brain tumor - Recurrenceremnant of previous lesion",
+    "Post-operative Status with Small Hemorrhage",
+    "Postoperative encephalomalacia",
+    "Left Retro-orbital Haemangioma"
+  ]
+}

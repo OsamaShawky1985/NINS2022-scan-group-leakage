@@ -1,0 +1,29 @@
+comparison,a,b,metric,seeds,diff,ci_lo,ci_hi
+image-level minus group-exclusive,image/vgg16,group/vgg16,slice_auc,3,0.12859201213235086,0.08872777356711438,0.1685573304169087
+image-level minus group-exclusive,image/vgg16,group/vgg16,pat_auc_mean,3,0.2419636617749826,0.15948637316561845,0.33386180992313064
+image-level minus group-exclusive,image_aug/vgg16,group_aug/vgg16,slice_auc,3,0.15435231731525326,0.12199215833844898,0.18640480508243812
+image-level minus group-exclusive,image_aug/vgg16,group_aug/vgg16,pat_auc_mean,3,0.27533193570929426,0.18797606568832978,0.3728205800139762
+densenet121 minus vgg16,group/densenet121,group/vgg16,slice_auc,3,0.018014925425911876,-0.017695033266422806,0.050538823919622854
+densenet121 minus vgg16,group/densenet121,group/vgg16,pat_auc_mean,3,0.05345911949685537,-0.012080712788259937,0.12596523410202656
+densenet121: augmentation minus none,group_aug/densenet121,group/densenet121,slice_auc,3,0.013423855221556388,-0.0067511617660718955,0.03165817145664227
+densenet121: augmentation minus none,group_aug/densenet121,group/densenet121,pat_auc_mean,3,-0.0019217330538084942,-0.04804769392033542,0.04421296296296287
+resnet50 minus vgg16,group/resnet50,group/vgg16,slice_auc,3,-8.066722625414229e-05,-0.0435965670677784,0.04015723705585258
+resnet50 minus vgg16,group/resnet50,group/vgg16,pat_auc_mean,3,0.030922431865828142,-0.049274982529699536,0.11584119496855338
+resnet50: augmentation minus none,group_aug/resnet50,group/resnet50,slice_auc,3,0.014790556939790441,-0.01209966872658772,0.04262985232816565
+resnet50: augmentation minus none,group_aug/resnet50,group/resnet50,pat_auc_mean,3,0.005939902166317235,-0.041583682739343104,0.055909329140461206
+vgg16: augmentation minus none,group_aug/vgg16,group/vgg16,slice_auc,3,0.021031990190865286,-0.013380583027274486,0.054237441938891046
+vgg16: augmentation minus none,group_aug/vgg16,group/vgg16,pat_auc_mean,3,0.03843466107617055,-0.03389675052410903,0.10657320055904962
+fine-tuned VGG16 minus frozen vgg16 head,finetune/vgg16_ft,group/vgg16,slice_auc,1,-0.018562854797666728,-0.09177874649509811,0.046388917216002586
+fine-tuned VGG16 minus frozen vgg16 head,finetune/vgg16_ft,group/vgg16,pat_auc_mean,1,-0.047169811320754707,-0.18658280922431864,0.08911163522012577
+densenet121: extra_lr minus MLP head,extra_lr/densenet121,group/densenet121,slice_auc,3,0.01300035228372228,-0.032538977080254314,0.05399540423586426
+densenet121: extra_lr minus MLP head,extra_lr/densenet121,group/densenet121,pat_auc_mean,3,-0.044898672257162854,-0.11373602375960873,0.02272449336128575
+resnet50: extra_lr minus MLP head,extra_lr/resnet50,group/resnet50,slice_auc,3,-0.0031514917248686527,-0.05252008675092639,0.046568129985666985
+resnet50: extra_lr minus MLP head,extra_lr/resnet50,group/resnet50,pat_auc_mean,3,-0.06009783368273939,-0.1396182739343117,0.016775856044723977
+vgg16: extra_lr minus MLP head,extra_lr/vgg16,group/vgg16,slice_auc,3,0.014852438647601773,-0.030691661223793906,0.06104034906209133
+vgg16: extra_lr minus MLP head,extra_lr/vgg16,group/vgg16,pat_auc_mean,3,0.00262054507337528,-0.09399021663172606,0.09888190076869323
+densenet121: extra_mil minus MLP head,extra_mil/densenet121,group/densenet121,slice_auc,3,0.04561046525762021,-0.05362791658481775,0.12871504036326242
+densenet121: extra_mil minus MLP head,extra_mil/densenet121,group/densenet121,pat_auc_mean,3,-0.1118099231306778,-0.1993535988819008,-0.023052061495457767
+resnet50: extra_mil minus MLP head,extra_mil/resnet50,group/resnet50,slice_auc,3,0.13261332861264308,0.04939811433404251,0.20561643975085275
+resnet50: extra_mil minus MLP head,extra_mil/resnet50,group/resnet50,pat_auc_mean,3,-0.008909853249475908,-0.12578616352201258,0.1041229909154437
+vgg16: extra_mil minus MLP head,extra_mil/vgg16,group/vgg16,slice_auc,3,-0.04237720127600081,-0.10298216283472109,0.01623672270157931
+vgg16: extra_mil minus MLP head,extra_mil/vgg16,group/vgg16,pat_auc_mean,3,-0.13032844164919635,-0.20685709294199858,-0.0593990216631726

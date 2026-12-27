@@ -6,6 +6,8 @@ Code and non-image data for the paper:
 
 The repository contains no images. Obtain the NINS2022 dataset from its original publication, then check that your copy matches ours with `dataset_fingerprint.py --check`.
 
+Release hash of the copy used in the paper: `c0191498004814b6fe04021c99a00593` (5,285 files, 37 folders).
+
 ## Contents
 
 | Folder | Contents |
