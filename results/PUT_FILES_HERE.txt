@@ -1,0 +1,5 @@
+Copy these files here from your reruns folder, then delete this note:
+split_group.csv, split_group_noambig.csv, fold_composition.csv, run_config.json,
+preds.csv, preds_extra.csv, preds_finetune.csv, eval_*.csv,
+gapcheck/gap_stats.csv, gapcheck/continuity_folders.csv, gapcheck/groups_conservative.csv,
+split_cv5_component.csv

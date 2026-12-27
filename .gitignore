@@ -1,0 +1,12 @@
+# never commit images, features or model weights
+*.jpg
+*.jpeg
+*.png
+!figures/*.png
+*.npy
+*.keras
+*.h5
+*.pt
+*.pth
+__pycache__/
+images.npy
