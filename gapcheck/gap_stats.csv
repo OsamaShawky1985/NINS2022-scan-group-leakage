@@ -1,0 +1,38 @@
+folder,label,groups,files,copy_files,min_cut_gap,max_within_gap,ratio,usual_step,share_usual_step,groups_contiguous
+Normal,0,44,1749,36,16386.0,16002.0,1.0239970003749532,16,0.9442780107849011,True
+Stroke(infarct),0,19,906,0,109298.0,106214.0,1.0290357203381852,16,0.9425028184892897,True
+Stroke (Haemorrhage),0,13,564,76,68661.0,55879.0,1.2287442509708477,16,0.9326315789473684,True
+Brain Atrophy,0,8,264,0,42048.0,28901.0,1.4548977544029618,16,0.89453125,True
+Encephalomalacia with gliotic change,0,2,76,0,68783.0,20100.0,3.422039800995025,16,0.972972972972973,True
+Brain Tumor,1,3,76,0,13938.0,624.0,22.33653846153846,16,0.9863013698630136,True
+Obstructive Hydrocephalus,0,2,76,0,118498.0,4175.0,28.382754491017963,16,0.972972972972973,True
+Left Retro-orbital Haemangioma,0,2,112,38,26306.0,594.0,44.28619528619529,16,0.9722222222222222,True
+meningioma,1,2,76,0,1344304.0,14966.0,89.82386743284779,16,0.972972972972973,True
+Brain Infection,0,2,38,0,5730.0,16.0,358.125,16,1.0,True
+Microvascular ischemic change,0,2,72,0,15544314.0,21100.0,736.697345971564,16,0.9571428571428572,True
+Brain tumor - Recurrenceremnant of previous lesion,1,3,114,0,2259681.0,624.0,3621.283653846154,16,0.972972972972973,True
+Brain Tumor (Hemangioblastoma  Pleomorphic xanthroastrocytoma  metastasis),1,2,74,0,52302615.0,1618.0,32325.472805933252,16,0.9722222222222222,True
+Brain Infection with abscess,0,2,76,0,39675643.0,624.0,63582.76121794872,16,0.972972972972973,True
+Glioma,1,2,76,0,49491857.0,624.0,79313.87339743589,16,0.972972972972973,True
+Brain Tumor (Ependymoma),1,1,36,0,,592.0,,16,0.9714285714285714,True
+Brain tumor (Astrocytoma Ganglioglioma),1,1,38,0,,608.0,,16,0.9459459459459459,True
+Brain tumor (Dermoid cyst craniopharyngioma),1,1,38,0,,3696.0,,16,0.972972972972973,True
+Brain tumor operated with ventricular hemorrhage,1,1,76,0,,14537665.0,,16,0.96,True
+Cerebral Hemorrhage,0,1,36,0,,9822.0,,16,0.9714285714285714,True
+Cerebral abscess,0,1,36,0,,592.0,,16,0.9714285714285714,True
+Hemorrhagic collection,0,1,38,0,,624.0,,16,0.972972972972973,True
+Ischemic change  demyelinating plaque,0,1,38,0,,626.0,,16,0.972972972972973,True
+Leukoencephalopathy with subcortical cysts,0,1,38,0,,608.0,,16,0.972972972972973,True
+Malformation (Chiari I),0,1,38,0,,293.0,,16,0.972972972972973,True
+Mid triventricular hydrocephalus,0,1,38,0,,624.0,,16,0.972972972972973,True
+NMOSD  ADEM,0,1,36,0,,12900.0,,16,0.9714285714285714,True
+Post-operative Status with Small Hemorrhage,0,1,38,0,,608.0,,16,0.972972972972973,True
+Postoperative encephalomalacia,0,1,38,0,,1042.0,,16,0.9459459459459459,True
+Small Vessel Diease Demyelination,0,1,38,0,,608.0,,16,0.972972972972973,True
+Stroke (Demyelination),0,1,38,0,,48796.0,,16,0.972972972972973,True
+White Matter Disease,0,1,36,0,,592.0,,16,0.9714285714285714,True
+cerebral venous sinus thrombosis,0,1,76,0,,10099244.0,,16,0.96,True
+demyelinating lesions,0,1,38,0,,1040.0,,16,0.9459459459459459,True
+focal pachymeningitis,0,1,36,0,,592.0,,16,0.9714285714285714,True
+pituitary tumor,1,1,76,0,,12308348.0,,16,0.96,True
+small meningioma,1,1,36,0,,7192.0,,16,0.9428571428571428,True

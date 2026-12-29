@@ -1,0 +1,65 @@
+GAP STATISTICS (sorted by ratio; NaN = one group in the folder)
+                                                                    folder  label  groups  files  copy_files  min_cut_gap  max_within_gap     ratio  usual_step  share_usual_step  groups_contiguous
+                                                                    Normal      0      44   1749          36      16386.0         16002.0     1.024          16             0.944               True
+                                                           Stroke(infarct)      0      19    906           0     109298.0        106214.0     1.029          16             0.943               True
+                                                      Stroke (Haemorrhage)      0      13    564          76      68661.0         55879.0     1.229          16             0.933               True
+                                                             Brain Atrophy      0       8    264           0      42048.0         28901.0     1.455          16             0.895               True
+                                      Encephalomalacia with gliotic change      0       2     76           0      68783.0         20100.0     3.422          16             0.973               True
+                                                               Brain Tumor      1       3     76           0      13938.0           624.0    22.337          16             0.986               True
+                                                 Obstructive Hydrocephalus      0       2     76           0     118498.0          4175.0    28.383          16             0.973               True
+                                            Left Retro-orbital Haemangioma      0       2    112          38      26306.0           594.0    44.286          16             0.972               True
+                                                                meningioma      1       2     76           0    1344304.0         14966.0    89.824          16             0.973               True
+                                                           Brain Infection      0       2     38           0       5730.0            16.0   358.125          16             1.000               True
+                                             Microvascular ischemic change      0       2     72           0   15544314.0         21100.0   736.697          16             0.957               True
+                        Brain tumor - Recurrenceremnant of previous lesion      1       3    114           0    2259681.0           624.0  3621.284          16             0.973               True
+Brain Tumor (Hemangioblastoma  Pleomorphic xanthroastrocytoma  metastasis)      1       2     74           0   52302615.0          1618.0 32325.473          16             0.972               True
+                                              Brain Infection with abscess      0       2     76           0   39675643.0           624.0 63582.761          16             0.973               True
+                                                                    Glioma      1       2     76           0   49491857.0           624.0 79313.873          16             0.973               True
+                                                  Brain Tumor (Ependymoma)      1       1     36           0          NaN           592.0       NaN          16             0.971               True
+                                   Brain tumor (Astrocytoma Ganglioglioma)      1       1     38           0          NaN           608.0       NaN          16             0.946               True
+                              Brain tumor (Dermoid cyst craniopharyngioma)      1       1     38           0          NaN          3696.0       NaN          16             0.973               True
+                          Brain tumor operated with ventricular hemorrhage      1       1     76           0          NaN      14537665.0       NaN          16             0.960               True
+                                                       Cerebral Hemorrhage      0       1     36           0          NaN          9822.0       NaN          16             0.971               True
+                                                          Cerebral abscess      0       1     36           0          NaN           592.0       NaN          16             0.971               True
+                                                    Hemorrhagic collection      0       1     38           0          NaN           624.0       NaN          16             0.973               True
+                                     Ischemic change  demyelinating plaque      0       1     38           0          NaN           626.0       NaN          16             0.973               True
+                                Leukoencephalopathy with subcortical cysts      0       1     38           0          NaN           608.0       NaN          16             0.973               True
+                                                   Malformation (Chiari I)      0       1     38           0          NaN           293.0       NaN          16             0.973               True
+                                          Mid triventricular hydrocephalus      0       1     38           0          NaN           624.0       NaN          16             0.973               True
+                                                               NMOSD  ADEM      0       1     36           0          NaN         12900.0       NaN          16             0.971               True
+                               Post-operative Status with Small Hemorrhage      0       1     38           0          NaN           608.0       NaN          16             0.973               True
+                                            Postoperative encephalomalacia      0       1     38           0          NaN          1042.0       NaN          16             0.946               True
+                                         Small Vessel Diease Demyelination      0       1     38           0          NaN           608.0       NaN          16             0.973               True
+                                                    Stroke (Demyelination)      0       1     38           0          NaN         48796.0       NaN          16             0.973               True
+                                                      White Matter Disease      0       1     36           0          NaN           592.0       NaN          16             0.971               True
+                                          cerebral venous sinus thrombosis      0       1     76           0          NaN      10099244.0       NaN          16             0.960               True
+                                                     demyelinating lesions      0       1     38           0          NaN          1040.0       NaN          16             0.946               True
+                                                     focal pachymeningitis      0       1     36           0          NaN           592.0       NaN          16             0.971               True
+                                                           pituitary tumor      1       1     76           0          NaN      12308348.0       NaN          16             0.960               True
+                                                          small meningioma      1       1     36           0          NaN          7192.0       NaN          16             0.943               True
+
+SCAN CONTINUITY
+Consecutive-file pairs: 5098 (93 filename boundaries, 5001 within groups, 4 jumps inside a group)
+Image correlation, median: within groups 0.827; across filename boundaries 0.506
+AUC of image dissimilarity for telling boundaries from within-group pairs: 0.949
+Filename boundaries that are also among the folder's largest image-similarity drops: 26 of 93 (28.0%)
+  in folders with ambiguous gaps (ratio < 2): 21 of 80
+Conservative grouping: 19 ambiguous cuts removed in 4 folders; 130 -> 111 groups (groups_conservative.csv)
+
+PER FOLDER
+                                                                    folder  ambiguous_gaps  boundaries  agree_top_drops  agreement                                                                                                                           boundary_ranks  within_pairs  auc_folder
+                                                           Stroke(infarct)            True          18                4      0.222                                                                                     5 11 14 17 21 23 25 27 29 33 34 35 37 45 49 53 58 65           886       0.974
+                                                      Stroke (Haemorrhage)            True          12                3      0.250                                                                                                        5 9 12 14 18 20 22 23 27 28 45 61           475       0.964
+                                                                    Normal            True          43               12      0.279 2 9 14 18 22 26 30 32 33 38 40 43 44 50 51 53 54 55 56 57 61 65 67 69 71 73 76 78 83 86 87 88 93 107 114 115 124 139 142 507 578 663 794          1669       0.943
+                                                             Brain Atrophy            True           7                2      0.286                                                                                                                      1 6 9 10 11 102 175           256       0.840
+Brain Tumor (Hemangioblastoma  Pleomorphic xanthroastrocytoma  metastasis)           False           1                0      0.000                                                                                                                                        3            72       0.972
+                        Brain tumor - Recurrenceremnant of previous lesion           False           2                0      0.000                                                                                                                                      3 5           111       0.977
+                                      Encephalomalacia with gliotic change           False           1                0      0.000                                                                                                                                        3            74       0.973
+                                            Left Retro-orbital Haemangioma           False           1                0      0.000                                                                                                                                        3            72       0.972
+                                             Microvascular ischemic change           False           1                0      0.000                                                                                                                                        3            70       0.971
+                                                 Obstructive Hydrocephalus           False           1                0      0.000                                                                                                                                        2            74       0.986
+                                                                meningioma           False           1                0      0.000                                                                                                                                        7            74       0.919
+                                                           Brain Infection           False           1                1      1.000                                                                                                                                        1            36       1.000
+                                              Brain Infection with abscess           False           1                1      1.000                                                                                                                                        1            74       1.000
+                                                               Brain Tumor           False           2                2      1.000                                                                                                                                      1 2            73       1.000
+                                                                    Glioma           False           1                1      1.000                                                                                                                                        1            74       1.000
