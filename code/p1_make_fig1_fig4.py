@@ -31,8 +31,8 @@ def gaps(m, folder):
 
 def fig1(m, out):
     fig, axes = plt.subplots(1, 2, figsize=(10.2, 3.9), dpi=200)
-    panels = [("Brain tumor - Recurrenceremnant of previous lesion", "(a) Tumour folder: recurrence / remnant"),
-              ("Brain Atrophy", "(b) Non-tumour folder: brain atrophy")]
+    panels = [("Brain tumor - Recurrenceremnant of previous lesion", "(a) Tumor folder: recurrence / remnant"),
+              ("Brain Atrophy", "(b) Non-tumor folder: brain atrophy")]
     for ax, (folder, title) in zip(axes, panels):
         d, cut, n = gaps(m, folder)
         x = np.arange(1, len(d) + 1)

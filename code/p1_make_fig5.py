@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-p1_make_fig5.py - Figure 5: ROC curves, image-level vs group-exclusive (VGG16, original
+p1_make_fig5.py - Figure 5: ROC curves, image-level vs patient-exclusive (VGG16, original
 slices), at the slice and the patient level. Thin lines = individual seeds; thick line =
 vertical average over seeds; the AUC in the legend is the mean of the seed AUCs (Table 3).
 Under the image-level protocol a patient's score is the mean of all its out-of-fold slices.
@@ -48,8 +48,8 @@ def main():
     plt.rcParams.update({"font.family": "serif", "font.serif": ["Nimbus Roman", "Times New Roman",
                          "DejaVu Serif"], "font.size": 11, "mathtext.fontset": "stix"})
     fig, axes = plt.subplots(1, 2, figsize=(10.2, 4.5), dpi=200)
-    titles = {"slice": f"(a) Slice level ({len(g0):,} slices, {n_tsl} tumour)",
-              "patient": f"(b) Patient level ({n_pat} patients, {n_tpat} tumour)"}
+    titles = {"slice": f"(a) Slice level ({len(g0):,} slices, {n_tsl} tumor)",
+              "patient": f"(b) Patient level ({n_pat} groups, {n_tpat} tumor)"}
     for ax, level in zip(axes, ("slice", "patient")):
         for run in ("image", "group"):
             cs = curves(D[D.run == run], level)
