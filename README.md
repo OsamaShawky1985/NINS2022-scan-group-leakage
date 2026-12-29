@@ -2,7 +2,7 @@
 
 Code and non-image data for the paper:
 
-> O. Shawky, W. Mohammed, M. Abdel-Kader. "Reconstructing Scan Groups from Slice Metadata: Evaluation Leakage and Limited Generalization of Transfer Learning for Brain Tumor Detection on NINS2022." *International Journal of Intelligent Engineering and Systems* (under review).
+> O. Shawky, M. Abdel-Kader, W. Mohammed. "Reconstructing Scan Groups from Slice Metadata: Evaluation Leakage and Limited Generalization of Transfer Learning for Brain Tumor Detection on NINS2022." *International Journal of Intelligent Engineering and Systems* (under review).
 
 The repository contains no images. Obtain the NINS2022 dataset from its original publication, then check that your copy matches ours with `dataset_fingerprint.py --check`.
 
